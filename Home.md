@@ -1,0 +1,2 @@
+![stats-filled](https://github.com/Amiru2007/icons-i-nedd-in-my-project-personal/blob/main/ic_fluent_poll_24_filled.svg)
+![stats-regular](https://github.com/Amiru2007/icons-i-nedd-in-my-project-personal/blob/main/ic_fluent_poll_24_regular.svg)
